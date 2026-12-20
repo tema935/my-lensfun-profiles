@@ -13,11 +13,6 @@
             <distortion model="ptlens" focal="135" a="-0.000697" b="0.003254" c="0.000164"/>
             <distortion model="ptlens" focal="165" a="-0.0032385" b="0.0214017" c="-0.0182542"/>
             <distortion model="ptlens" focal="200" a="0.0033293" b="-0.0003895" c="0.0072979"/>
-            <tca model="poly3" focal="100" vr="1.0001248" vb="0.9999425"/>
-            <tca model="poly3" focal="120" vr="0.9999757" vb="1.0000009"/>
-            <tca model="poly3" focal="135" vr="0.9999016" vb="1.0000287"/>
-            <tca model="poly3" focal="165" vr="0.9996745" vb="0.9999532"/>
-            <tca model="poly3" focal="200" vr="0.9996763" vb="0.9998813"/>
         </calibration>
     </lens>
 </lensdatabase>
